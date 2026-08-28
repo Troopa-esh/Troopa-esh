@@ -69,3 +69,4 @@ Construir uma nova geração de soluções digitais onde **engenharia, automaç�
 🪐 **TROOPA** — *Automação Inteligente e Impacto Real.*
 *Não começamos pelo código. Começamos pelo problema.*
 EOF
+# Troopa-esh
